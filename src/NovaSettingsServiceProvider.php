@@ -90,7 +90,7 @@ class NovaSettingsServiceProvider extends ServiceProvider
 
         if ($this->app->routesAreCached()) return;
 
-        Route::middleware(['nova', Authorize::class, SettingsPathExists::class])
+        Route::middleware(['nova:api', Authorize::class, SettingsPathExists::class])
             ->domain(config('nova.domain', null))
             ->group(__DIR__ . '/../routes/api.php');
     }
