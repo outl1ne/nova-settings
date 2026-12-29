@@ -1,0 +1,19 @@
+CHANGELOG.md
+  s_a4a8fb4fc0e410::t_6f77db2e802b8a 8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "25413b596ab7a7f3109fd9e605dfda813dbe21f3",
+  "prompts": {},
+  "sessions": {
+    "s_a4a8fb4fc0e410": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4929298d-cde9-454e-9e3b-971933e11a30",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Tarvo Reinpalu <tarvo@versioon.ee>"
+    }
+  }
+}
